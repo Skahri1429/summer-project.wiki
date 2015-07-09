@@ -76,7 +76,7 @@ Controlled with tab bar controller. Each tab also contains a table view.
 Everything else will be accessed from Foursquare's API. Other APIs will be accessed as needed.
 
 # MVP Milestones
-## Week 3
+## Week 3 (2 days)
 -Finish Makestagram part 2 and review overall process of designing it.
 
 -Finalize project details. 
@@ -110,5 +110,6 @@ Everything else will be accessed from Foursquare's API. Other APIs will be acces
 ## Week 8
 -Begin user testing on Monday. Polish and debug according to results. Add possible features if necessary, then repeat.
 
+Total time: 22 x 1.2 = 26.4 days of work.
 # Optional features
 Possible integration with Elliot's app idea for a dinner Uber reservation - once you've selected a place, it can forward it to his app to make the payment/reservation thing.
