@@ -12,6 +12,9 @@ Since users of this app are more likely to already have a comfort zone that they
 After a long, hectic work or school week, people like to go out for the weekend. Maybe they're taking a day trip to the beach. Maybe they're just heading downtown. Maybe they just want to stay nearby and have a good time, but they're tired of going to the same bar every weekend. Whatever the case, there is an obvious need for variety. However, some people are not as open to experimentation as others, regardless of whether it's because they don't have as much disposable income or that they're simply picky eaters. This user wants variety, but also wants to be sure that they're going to like what they're splurging on. This is where the app comes in: over time, it will have learned about the user and recognized patterns in the user's taste. So now, when it's late at night and a user is searching for dinner out of the hundreds of restaurants downtown, they're not overwhelmed with choice because they can choose out of the top 5 recommended places to go in the Plate screen. The app solves the problem mainly by eliminating the stress of choosing wrong out of so many possibilities; it's as if it has personally tried everything everywhere and knows exactly what to recommend.
 
 ## Inspiration/Reference Apps
+
+-Foodspotting (KILL IT)
+
 -Yelp
 
 -Foursquare
@@ -42,7 +45,24 @@ Me: Ability to edit account, location settings, data collected, etc.
 Controlled with tab bar controller. Each tab also contains a table view. 
 
 ## View/View Controllers/Classes
+
 ## Data Models
+
+-User
+
+-Login
+
+-Favorite ingredients
+
+-Favorite food/restaurants/other places
+
+-Location
+
+-Search history
+
+-Food history
+
+-Bookmarked restaurants
 
 # MVP Milestones
 ## Week 3
