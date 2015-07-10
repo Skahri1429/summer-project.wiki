@@ -41,6 +41,8 @@ Login/sign up screen
 
 Plate: Top 5 suggestions (what can you see on your plate?), trending in your area.
 
+Pick for me!: For when you _know_ where you want to go and you're already there but you don't know what to get because your bf took you on a date to some random new place. 
+
 Search: Simple search
 
 Favorites: Acts as bookmark
